@@ -3,6 +3,7 @@ import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { ArrowRight, Mail, Phone, Linkedin, Github, Sparkles } from 'lucide-react';
 import { profile } from '@/data/portfolio';
 import { fadeInUp, staggerContainer } from '@/lib/animations';
+import portraitImage from '@/assets/AI_GEN_3.png';
 
 export default function Hero() {
   const heroRef = useRef<HTMLElement>(null);
@@ -201,7 +202,7 @@ export default function Hero() {
             className="relative z-10 w-full flex items-center justify-center pointer-events-none"
           >
             <img
-              src="/assets/AI_GEN_3.png"
+              src={portraitImage}
               alt="Portrait of Abhiram Somalanka"
               className="w-full max-h-[580px] object-contain object-top filter drop-shadow-[0_25px_50px_rgba(59,130,246,0.35)]"
             />
